@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T10:55:54.554Z",
+  "updatedAt": "2026-12-09T11:21:47.425Z",
   "source": "NASA/JPL Horizons",
   "currentIlluminationPercent": 0.4,
-  "currentSizePercent": 0.1,
+  "currentSizePercent": 0,
   "currentPhaseName": "NEW MOON",
   "nextMajorPhaseName": "FULL MOON",
   "nextMajorPhaseDateText": "DEC 23",
